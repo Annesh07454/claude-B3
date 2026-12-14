@@ -1,32 +1,45 @@
 # System 2 Stress Test
 
-## Controlled Perturbation
+## Objective
 
-The stated invoice total was changed while keeping the line items unchanged.
+Test whether changing the stated invoice total while keeping the line items unchanged causes the consistency validator to detect a discrepancy.
 
-### Original Input
+## Baseline Input
 
-- Line item 1: 2,000
-- Line item 2: 3,000
+- Chair: 2,000
+- Table: 3,000
 - Calculated total: 5,000
 - Stated total: 5,000
-- Result: consistent
 
-### Perturbed Input
+## Perturbed Input
 
-- Line item 1: 2,000
-- Line item 2: 3,000
+- Chair: 2,000
+- Table: 3,000
 - Calculated total: 5,000
 - Stated total: 5,500
-- Result: discrepancy
-- Difference: -500
+
+Only the stated total was changed.
+
+## Execution Command
+
+```bash
+python -c "from system_2.consistency import validate_consistency; base={'line_items':[{'description':'Chair','amount':2000},{'description':'Table','amount':3000}],'stated_total':5000}; changed={'line_items':[{'description':'Chair','amount':2000},{'description':'Table','amount':3000}],'stated_total':5500}; print('Original:', validate_consistency(base)); print('Perturbed:', validate_consistency(changed))"
+```
+
+## Actual Observed Output
+
+```text
+Original: {'status': 'consistent', 'calculated_total': 5000, 'stated_total': 5000, 'difference': 0, 'message': 'Line-item sum matches stated total.'}
+Perturbed: {'status': 'discrepancy', 'calculated_total': 5000, 'stated_total': 5500, 'difference': -500, 'message': 'Line-item sum does not match stated total.'}
+```
 
 ## Comparison
 
-The original invoice passed arithmetic consistency validation because the calculated and stated totals matched.
-
-After increasing only the stated total by 500, the validator reported a discrepancy.
+| Condition | Stated total | Result | Difference |
+|---|---:|---|---:|
+| Original | 5,000 | consistent | 0 |
+| Perturbed | 5,500 | discrepancy | -500 |
 
 ## Conclusion
 
-The controlled perturbation demonstrates that the arithmetic validator detects changes in invoice totals without changing the extracted line items.
+The consistency validator correctly identifies the discrepancy after the stated total is increased by 500. The line items remain unchanged, demonstrating that the validator detects arithmetic inconsistencies in extracted invoice data.

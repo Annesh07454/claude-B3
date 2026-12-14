@@ -1,10 +1,5 @@
-]633;E;echo "Python Version:";17b48602-b21e-45f0-a461-43e5ddf043df]633;CPython Version:
+Python version:
 Python 3.10.14
-Operating System:
-Linux-4.19.0-gvisor-x86_64-with-glibc2.31
-pytest:
-pytest 9.2.0
-mypy:
-mypy 2.4.1 (compiled: yes)
-ruff:
-ruff 0.17.7
+
+Operating system:
+Linux vscode 4.19.0-gvisor #1 SMP Sun Jan 10 15:06:54 PST 2016 x86_64 x86_64 x86_64 GNU/Linux
