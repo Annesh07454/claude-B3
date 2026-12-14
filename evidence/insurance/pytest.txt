@@ -1,0 +1,13 @@
+============================= test session starts ==============================
+platform linux -- Python 3.10.14, pytest-9.2.0, pluggy-1.7.0 -- /voc/work/three_systems_project/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /voc/work/three_systems_project
+collecting ... collected 5 items
+
+system_1/tests/test_system1.py::test_valid_document PASSED               [ 20%]
+system_1/tests/test_system1.py::test_invalid_policy_type PASSED          [ 40%]
+system_1/tests/test_system1.py::test_retry_with_trusted_correction PASSED [ 60%]
+system_1/tests/test_system1.py::test_high_amount_routes_to_human PASSED  [ 80%]
+system_1/tests/test_system1.py::test_fraud_flag_routes_to_human PASSED   [100%]
+
+============================== 5 passed in 0.09s ===============================

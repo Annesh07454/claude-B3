@@ -1,0 +1,14 @@
+============================= test session starts ==============================
+platform linux -- Python 3.10.14, pytest-9.2.0, pluggy-1.7.0 -- /voc/work/three_systems_project/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /voc/work/three_systems_project
+collecting ... collected 6 items
+
+system_2/tests/test_system2.py::test_invoice_classification PASSED       [ 16%]
+system_2/tests/test_system2.py::test_structured_invoice_extraction PASSED [ 33%]
+system_2/tests/test_system2.py::test_missing_fields_remain_none PASSED   [ 50%]
+system_2/tests/test_system2.py::test_arithmetic_discrepancy_detected PASSED [ 66%]
+system_2/tests/test_system2.py::test_consistent_invoice PASSED           [ 83%]
+system_2/tests/test_system2.py::test_invalid_schema_rejects_negative_quantity PASSED [100%]
+
+============================== 6 passed in 0.84s ===============================

@@ -1,0 +1,7 @@
+UNCHANGED: claim_amount=50000
+{'decision': 'auto_approved', 'document_id': 'PERTURB001', 'reasons': []}
+
+CHANGED: claim_amount=150000
+{'decision': 'human_review',
+ 'document_id': 'PERTURB001',
+ 'reasons': ['High claim amount']}

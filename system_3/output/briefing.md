@@ -31,6 +31,6 @@ No source disclosed this information.
 
 ## Failed Sources
 
-- Industry Database (SRC004): Connection timeout
+- Industry Database (SRC004): Simulated connection timeout
 
 Note: Conflicting values are preserved with their source attribution. No unsupported value is selected or averaged.

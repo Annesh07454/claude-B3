@@ -1,3 +1,4 @@
+import argparse
 import json
 from pathlib import Path
 from typing import Any
@@ -32,11 +33,13 @@ def create_briefing(results: dict[str, Any]) -> str:
             lines.append(f"### {finding['metric'].title()}")
             lines.append(finding["explanation"])
             lines.append("")
+
             for evidence in finding["evidence"]:
                 lines.append(
                     f"- {evidence['source_name']} "
                     f"({evidence['source_id']}): {evidence['value']}"
                 )
+
             lines.append("")
 
     lines.append("## Failed Sources")
@@ -61,7 +64,24 @@ def create_briefing(results: dict[str, Any]) -> str:
 
 
 def main() -> None:
-    results = synthesize_sources(SOURCES)
+    parser = argparse.ArgumentParser()
+    parser.add_argument(
+        "--simulate-timeout",
+        action="store_true",
+        help="Simulate a timeout from the industry database.",
+    )
+    args = parser.parse_args()
+
+    sources = [dict(source) for source in SOURCES]
+
+    if args.simulate_timeout:
+        for source in sources:
+            if source["source_id"] == "SRC004":
+                source["status"] = "failed"
+                source["error"] = "Simulated connection timeout"
+                print("SIMULATION: Industry Database timeout triggered.")
+
+    results = synthesize_sources(sources)
 
     output_dir = Path("system_3/output")
     output_dir.mkdir(parents=True, exist_ok=True)

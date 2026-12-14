@@ -1,0 +1,5 @@
+UNCHANGED: all three sources report 500
+{'metric': 'employees', 'status': 'Well-Established', 'explanation': 'At least two available sources report the same value.', 'evidence': [{'source_id': 'SRC001', 'source_name': 'Annual Report', 'value': '500'}, {'source_id': 'SRC002', 'source_name': 'Financial News Report', 'value': '500'}, {'source_id': 'SRC003', 'source_name': 'Company Website', 'value': '500'}]}
+
+CHANGED: SRC001 reports 550
+{'metric': 'employees', 'status': 'Contested', 'explanation': 'Sources report conflicting values.', 'evidence': [{'source_id': 'SRC001', 'source_name': 'Annual Report', 'value': '550'}, {'source_id': 'SRC002', 'source_name': 'Financial News Report', 'value': '500'}, {'source_id': 'SRC003', 'source_name': 'Company Website', 'value': '500'}]}

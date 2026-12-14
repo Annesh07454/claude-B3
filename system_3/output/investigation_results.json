@@ -68,7 +68,7 @@
             "source_id": "SRC004",
             "source_name": "Industry Database",
             "status": "failed",
-            "error": "Connection timeout"
+            "error": "Simulated connection timeout"
         }
     ]
 }

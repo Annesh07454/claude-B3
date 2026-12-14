@@ -1,0 +1,84 @@
+[
+    {
+        "processing_result": {
+            "document_id": "DOC001",
+            "status": "validated",
+            "attempts": 1,
+            "errors": [],
+            "document": {
+                "document_id": "DOC001",
+                "policy_type": "health",
+                "claim_amount": 50000,
+                "customer_name": "Rahul"
+            }
+        },
+        "routing_decision": {
+            "document_id": "DOC001",
+            "decision": "auto_approved",
+            "reasons": []
+        }
+    },
+    {
+        "processing_result": {
+            "document_id": "DOC002",
+            "status": "validated",
+            "attempts": 1,
+            "errors": [],
+            "document": {
+                "document_id": "DOC002",
+                "policy_type": "vehicle",
+                "claim_amount": 150000,
+                "customer_name": "Priya"
+            }
+        },
+        "routing_decision": {
+            "document_id": "DOC002",
+            "decision": "human_review",
+            "reasons": [
+                "High claim amount"
+            ]
+        }
+    },
+    {
+        "processing_result": {
+            "document_id": "DOC003",
+            "status": "validated",
+            "attempts": 1,
+            "errors": [],
+            "document": {
+                "document_id": "DOC003",
+                "policy_type": "property",
+                "claim_amount": 75000,
+                "customer_name": "Amit",
+                "fraud_flag": true
+            }
+        },
+        "routing_decision": {
+            "document_id": "DOC003",
+            "decision": "human_review",
+            "reasons": [
+                "Fraud indicator detected"
+            ]
+        }
+    },
+    {
+        "processing_result": {
+            "document_id": "DOC004",
+            "status": "validated",
+            "attempts": 2,
+            "errors": [],
+            "document": {
+                "document_id": "DOC004",
+                "policy_type": "health",
+                "policy_type_candidate": "health",
+                "claim_amount": 30000,
+                "customer_name": "Neha"
+            }
+        },
+        "routing_decision": {
+            "document_id": "DOC004",
+            "decision": "auto_approved",
+            "reasons": []
+        }
+    }
+]

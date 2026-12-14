@@ -1,5 +1,12 @@
-Python version:
+=== ENVIRONMENT ===
 Python 3.10.14
+Linux-4.19.0-gvisor-x86_64-with-glibc2.31
 
-Operating system:
-Linux vscode 4.19.0-gvisor #1 SMP Sun Jan 10 15:06:54 PST 2016 x86_64 x86_64 x86_64 GNU/Linux
+=== PYTEST ===
+pytest 9.2.0
+
+=== MYPY ===
+mypy 2.4.1 (compiled: yes)
+
+=== RUFF ===
+ruff 0.17.7

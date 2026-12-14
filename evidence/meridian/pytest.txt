@@ -1,0 +1,13 @@
+============================= test session starts ==============================
+platform linux -- Python 3.10.14, pytest-9.2.0, pluggy-1.7.0 -- /voc/work/three_systems_project/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /voc/work/three_systems_project
+collecting ... collected 5 items
+
+system_3/tests/test_system3.py::test_matching_values_are_well_established PASSED [ 20%]
+system_3/tests/test_system3.py::test_conflicting_revenue_values_are_preserved PASSED [ 40%]
+system_3/tests/test_system3.py::test_undisclosed_debt_is_incomplete PASSED [ 60%]
+system_3/tests/test_system3.py::test_failed_source_is_annotated PASSED   [ 80%]
+system_3/tests/test_system3.py::test_failed_source_does_not_abort_synthesis PASSED [100%]
+
+============================== 5 passed in 0.07s ===============================

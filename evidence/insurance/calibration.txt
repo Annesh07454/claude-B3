@@ -1,0 +1,76 @@
+[
+    {
+        "policy_type": "health",
+        "field": "claim_amount",
+        "passed": 2,
+        "failed": 0
+    },
+    {
+        "policy_type": "health",
+        "field": "customer_name",
+        "passed": 1,
+        "failed": 1
+    },
+    {
+        "policy_type": "health",
+        "field": "document_id",
+        "passed": 2,
+        "failed": 0
+    },
+    {
+        "policy_type": "health",
+        "field": "policy_type",
+        "passed": 2,
+        "failed": 0
+    },
+    {
+        "policy_type": "property",
+        "field": "claim_amount",
+        "passed": 0,
+        "failed": 1
+    },
+    {
+        "policy_type": "property",
+        "field": "customer_name",
+        "passed": 1,
+        "failed": 0
+    },
+    {
+        "policy_type": "property",
+        "field": "document_id",
+        "passed": 1,
+        "failed": 0
+    },
+    {
+        "policy_type": "property",
+        "field": "policy_type",
+        "passed": 1,
+        "failed": 0
+    },
+    {
+        "policy_type": "vehicle",
+        "field": "claim_amount",
+        "passed": 1,
+        "failed": 1
+    },
+    {
+        "policy_type": "vehicle",
+        "field": "customer_name",
+        "passed": 2,
+        "failed": 0
+    },
+    {
+        "policy_type": "vehicle",
+        "field": "document_id",
+        "passed": 2,
+        "failed": 0
+    },
+    {
+        "policy_type": "vehicle",
+        "field": "policy_type",
+        "passed": 1,
+        "failed": 1
+    }
+]
+
+Calibration report saved to: system_1/output/calibration_report.json
