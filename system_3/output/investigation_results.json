@@ -1,0 +1,74 @@
+{
+    "findings": [
+        {
+            "metric": "debt",
+            "status": "Incomplete",
+            "explanation": "No source disclosed this information.",
+            "evidence": []
+        },
+        {
+            "metric": "employees",
+            "status": "Well-Established",
+            "explanation": "At least two available sources report the same value.",
+            "evidence": [
+                {
+                    "source_id": "SRC001",
+                    "source_name": "Annual Report",
+                    "value": "500"
+                },
+                {
+                    "source_id": "SRC002",
+                    "source_name": "Financial News Report",
+                    "value": "500"
+                },
+                {
+                    "source_id": "SRC003",
+                    "source_name": "Company Website",
+                    "value": "500"
+                }
+            ]
+        },
+        {
+            "metric": "location",
+            "status": "Well-Established",
+            "explanation": "At least two available sources report the same value.",
+            "evidence": [
+                {
+                    "source_id": "SRC001",
+                    "source_name": "Annual Report",
+                    "value": "Mumbai"
+                },
+                {
+                    "source_id": "SRC002",
+                    "source_name": "Financial News Report",
+                    "value": "Mumbai"
+                }
+            ]
+        },
+        {
+            "metric": "revenue",
+            "status": "Contested",
+            "explanation": "Sources report conflicting values.",
+            "evidence": [
+                {
+                    "source_id": "SRC001",
+                    "source_name": "Annual Report",
+                    "value": "₹120 crore"
+                },
+                {
+                    "source_id": "SRC002",
+                    "source_name": "Financial News Report",
+                    "value": "₹135 crore"
+                }
+            ]
+        }
+    ],
+    "failed_sources": [
+        {
+            "source_id": "SRC004",
+            "source_name": "Industry Database",
+            "status": "failed",
+            "error": "Connection timeout"
+        }
+    ]
+}
