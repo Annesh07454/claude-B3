@@ -1,0 +1,14 @@
+Insurance required-field perturbation
+Input: POL-2025-001.txt (Named Insured field blank)
+Command: policy-extractor pipeline <perturbation input folder> --routing-out <perturbation routing_decisions.json>
+
+Observed:
+- First API request: HTTP 200 OK.
+- Second API request: HTTP 404 Not Found.
+- Failure occurred in independent_review().
+- Retired model: claude-sonnet-4-5-20250929.
+- API reported retirement date: 2026-11-30.
+- No routing_decisions.json was produced.
+- Therefore, no completed routing decision or API-call count for a successful run is claimed.
+
+Fallback routing evidence: tests/test_us04_routing.py -v (9 passed).

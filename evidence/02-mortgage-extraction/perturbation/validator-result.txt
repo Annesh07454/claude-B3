@@ -1,0 +1,13 @@
+Mortgage perturbation — direct project validator
+Input: income_sum_perturbed.txt
+Change: Stated monthly total changed from 10,892.17 to 11,892.17; individual earnings unchanged.
+
+Command: Project MortgageExtraction model + validate() function, invoked directly without an API call.
+
+Actual output:
+Calculated: 9642.17
+Stated: 11892.17
+Consistent: False
+Discrepancies: [{'field': 'total_monthly_income', 'calculated': 9642.17, 'stated': 11892.17, 'delta': -2250.0}]
+
+Note: Full CLI extraction was attempted in replay and auto modes but did not complete. Replay had no matching cache entry; auto mode returned loan.amount=None and failed Pydantic validation. The direct validator check above succeeded.

@@ -1,24 +1,22 @@
-============================= test session starts ==============================
-platform linux -- Python 3.10.14, pytest-9.2.0, pluggy-1.7.0 -- /voc/work/three_systems_project/.venv/bin/python
-cachedir: .pytest_cache
-rootdir: /voc/work/three_systems_project
-collecting ... collected 16 items
+Aggregate Test Summary — Three Official Course Systems
+Run date: 2026-12-16
+Python: 3.11.14
 
-system_1/tests/test_system1.py::test_valid_document PASSED               [  6%]
-system_1/tests/test_system1.py::test_invalid_policy_type PASSED          [ 12%]
-system_1/tests/test_system1.py::test_retry_with_trusted_correction PASSED [ 18%]
-system_1/tests/test_system1.py::test_high_amount_routes_to_human PASSED  [ 25%]
-system_1/tests/test_system1.py::test_fraud_flag_routes_to_human PASSED   [ 31%]
-system_2/tests/test_system2.py::test_invoice_classification PASSED       [ 37%]
-system_2/tests/test_system2.py::test_structured_invoice_extraction PASSED [ 43%]
-system_2/tests/test_system2.py::test_missing_fields_remain_none PASSED   [ 50%]
-system_2/tests/test_system2.py::test_arithmetic_discrepancy_detected PASSED [ 56%]
-system_2/tests/test_system2.py::test_consistent_invoice PASSED           [ 62%]
-system_2/tests/test_system2.py::test_invalid_schema_rejects_negative_quantity PASSED [ 68%]
-system_3/tests/test_system3.py::test_matching_values_are_well_established PASSED [ 75%]
-system_3/tests/test_system3.py::test_conflicting_revenue_values_are_preserved PASSED [ 81%]
-system_3/tests/test_system3.py::test_undisclosed_debt_is_incomplete PASSED [ 87%]
-system_3/tests/test_system3.py::test_failed_source_is_annotated PASSED   [ 93%]
-system_3/tests/test_system3.py::test_failed_source_does_not_abort_synthesis PASSED [100%]
+Insurance Policy Extraction Pipeline:
+45 passed, 3 skipped
+Evidence: 01-policy-pipeline/tests-original-course.txt
 
-============================== 16 passed in 0.30s ==============================
+Mortgage Document Extraction System:
+25 passed, 0 skipped
+Evidence: 02-mortgage-extraction/tests.txt
+
+Supply Chain Risk Synthesis:
+34 passed, 0 skipped
+Evidence: 03-supply-chain/tests.txt
+
+TOTAL: 104 passed, 3 skipped
+
+Static checks:
+Insurance: Ruff passed; mypy no issues in 17 source files.
+Mortgage: Ruff passed; mypy no issues in 17 source files.
+Supply chain: Ruff passed; mypy no issues in 14 source files.

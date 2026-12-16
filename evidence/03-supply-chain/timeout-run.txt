@@ -1,0 +1,15 @@
+Supply-chain perturbation — simulated source timeout
+
+Command:
+python -m supply_chain_risk --offline --simulate-timeout meridian
+
+Observed output:
+- Sources unavailable: logistics unavailable (timeout)
+- Coordinator continued and produced a partial briefing.
+- Well-Established: available corroborated evidence remained.
+- Contested: none in the remaining available sources.
+- Incomplete: late_shipment_count was unavailable due to timeout; production_capacity_utilization had no reported metric.
+
+Comparison:
+The normal offline Meridian run included the logistics source and showed an on_time_delivery_rate conflict: 95.0% from supplier_audit versus 78.0% from logistics.
+With the simulated timeout, the logistics evidence was unavailable, so that conflict could not be evaluated. The coordinator completed with partial evidence rather than failing the entire investigation.

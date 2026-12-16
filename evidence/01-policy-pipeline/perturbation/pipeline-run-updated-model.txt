@@ -1,0 +1,13 @@
+2026-12-16 16:30:48,211 WARNING Anthropic: ANTHROPIC_API_KEY and ANTHROPIC_AUTH_TOKEN are both set. Using ANTHROPIC_API_KEY.
+2026-12-16 16:30:51,879 INFO HTTP Request: POST https://claude.vocareum.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-16 16:31:00,261 INFO HTTP Request: POST https://claude.vocareum.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-16 16:31:00,263 INFO review_disagreement policy_id=POL-2025-001 fields=['deductible', 'coverage_limit']
+{
+  "decisions_written": 1,
+  "auto_approve": 0,
+  "human_review": 1,
+  "spot_check": 0,
+  "escalations": 0,
+  "pattern_summary": {},
+  "output_path": "/voc/work/three_systems_project/evidence/01-policy-pipeline/perturbation/routing_decisions.json"
+}

@@ -1,12 +1,4 @@
-=== ENVIRONMENT ===
-Python 3.10.14
-Linux-4.19.0-gvisor-x86_64-with-glibc2.31
-
-=== PYTEST ===
-pytest 9.2.0
-
-=== MYPY ===
-mypy 2.4.1 (compiled: yes)
-
-=== RUFF ===
-ruff 0.17.7
+Operating System: Ubuntu 20.04.6 LTS (Focal Fossa)
+Python: 3.11.14
+Test mode: Offline/replay; no live API dependency for recorded test runs
+Run date: 2026-12-16
